@@ -1,0 +1,6 @@
+# Files and directories to exclude when publishing to pub.dev
+.dart_tool/
+.idea/
+build/
+*.iml
+.metadata

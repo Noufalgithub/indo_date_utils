@@ -1,0 +1,42 @@
+feat: initial release of indo_date_utils v1.0.0
+
+Lightweight, production-ready date and time utilities for Indonesian applications.
+
+Features:
+- Indonesian date formatting (long, short, and custom patterns)
+  * Long format: "Senin, 5 Februari 2026"
+  * Short format: "5 Feb 2026"
+  * Custom patterns with DDDD, DDD, DD, D, MMMM, MMM, MM, M, YYYY, YY
+
+- Relative time formatting in Indonesian
+  * "baru saja", "5 menit lalu", "kemarin", "2 hari lalu"
+  * Supports past and future dates
+  * Smart formatting for seconds, minutes, hours, days, weeks, months, years
+
+- Indonesian timezone support (WIB, WITA, WIT)
+  * Full timezone names and UTC offsets
+  * Easy integration with DateTime
+
+- Comprehensive date helpers
+  * Weekend/weekday checks
+  * Start/end of day, week, month, year
+  * Today, yesterday, tomorrow helpers
+  * Date comparison utilities (isSameDay, isSameWeek, etc.)
+
+Technical:
+- Pure Dart implementation (no platform dependencies)
+- Null-safe and Flutter compatible
+- Extension methods on DateTime for clean API
+- Static helper class for alternative usage
+- 27 comprehensive unit tests (100% passing)
+- Zero analyzer issues
+- Complete documentation and examples
+
+Package structure:
+- lib/indo_date_utils.dart - Main export
+- lib/src/constants.dart - Indonesian day/month names
+- lib/src/date_extensions.dart - DateTime extensions
+- lib/src/indo_date_formatter.dart - Static formatter class
+- lib/src/indo_timezone.dart - Timezone enum and helpers
+- example/example.dart - Complete usage examples
+- test/indo_date_utils_test.dart - Comprehensive test suite
